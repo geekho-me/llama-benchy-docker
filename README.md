@@ -53,6 +53,13 @@ docker run --rm \
 
 ### Example Output
 
+**Hardware:**
+```
+GPU: NVIDIA Quadro RTX 6000 (24GB VRAM)
+CUDA Version: 12.8
+Driver Version: 570.211.01
+```
+
 Successful benchmark run produces a results table:
 
 ```
